@@ -1,0 +1,14 @@
+
+
+# requirements.txt
+
+langchain
+langgraph
+langchain-groq
+langchain-mongodb
+pymongo
+python-dotenv
+streamlit
+dataclasses-json
+langgraph-checkpoint-mongodb
+grandalf
